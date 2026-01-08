@@ -1,5 +1,10 @@
 <script setup lang="ts">
 import HelloWorld from "./components/HelloWorld.vue";
+import { add } from "@pnpm-managed-ws/utils";
+
+// Test the add function
+const result = add(2, 3);
+console.log("2 + 3 =", result);
 </script>
 
 <template>
